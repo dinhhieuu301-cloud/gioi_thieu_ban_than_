@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân | Hồ sơ cá nhân</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <img src="avatar.svg" alt="Ảnh đại diện sinh viên ngành An toàn thông tin" class="avatar">
+      <div>
+        <h1>Nguyễn Minh H</h1>
+        <p class="subtitle">Sinh viên năm nhất • Định hướng Security Engineer</p>
+        <nav class="nav-links" aria-label="Điều hướng chính">
+          <a href="#about">Giới thiệu</a>
+          <a href="#skills">Kỹ năng</a>
+          <a href="#schedule">Kế hoạch</a>
+          <a href="#contact">Liên hệ</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>Giới thiệu bản thân</h2>
+      <p>
+        Xin chào! Mình là sinh viên năm nhất quan tâm đến lĩnh vực An toàn thông tin,
+        lập trình C nền tảng và đọc hiểu tài liệu kỹ thuật bằng tiếng Anh.
+      </p>
+      <p>
+        Trang web này được xây dựng bằng HTML5 và CSS thuần, tối ưu hiển thị trên cả
+        máy tính lẫn điện thoại trước khi xuất bản qua HTTPS.
+      </p>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Kỹ năng &amp; sở thích</h2>
+      <ul>
+        <li>Lập trình C cơ bản (con trỏ, cấu trúc dữ liệu, xử lý file)</li>
+        <li>Nắm cấu trúc web cơ bản (HTML5, CSS, HTTP/HTTPS, DevTools)</li>
+        <li>Tiếng Anh chuyên ngành CNTT &amp; bảo mật</li>
+        <li>Đọc write-up, ghi chú lab thực hành</li>
+      </ul>
+    </section>
+
+    <section id="schedule" class="card">
+      <h2>Bảng học tập &amp; mục tiêu</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Mảng</th>
+              <th>Trọng tâm</th>
+              <th>Mức độ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lập trình C</td>
+              <td>Bài tập thuật toán &amp; quản lý dữ liệu</td>
+              <td>Đang rèn luyện</td>
+            </tr>
+            <tr>
+              <td>Mạng &amp; Web</td>
+              <td>HTTPS, DNS, mã trạng thái, phân tích request</td>
+              <td>Cơ bản</td>
+            </tr>
+            <tr>
+              <td>Tiếng Anh</td>
+              <td>Tài liệu RFC, tài liệu kỹ thuật</td>
+              <td>Đang nâng cao</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Liên hệ</h2>
+      <p>
+        Kết nối với mình qua
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        hoặc gửi email trực tiếp tới
+        <a href="mailto:minh.h@example.com">minh.h@example.com</a>.
+      </p>
+
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Họ và tên</label>
+        <input type="text" id="name" name="name" placeholder="Nhập họ tên của bạn" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="ten@example.com" required>
+
+        <label for="message">Lời nhắn</label>
+        <textarea id="message" name="message" rows="4" placeholder="Nội dung cần trao đổi..." required></textarea>
+
+        <button type="submit">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Nguyễn Minh H • Xuất bản trên GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
